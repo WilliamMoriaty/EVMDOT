@@ -170,11 +170,3 @@ If you use this code, please cite:
   year    = {2026}
 }
 ```
-
----
-
-## Contact
-
-- Shun Wang — `spw5793@psu.edu` (Penn State University)
-- Chun Liu — `cliu124@illinoistech.edu` (Illinois Institute of Technology)
-- Wenrui Hao — `wxh64@psu.edu` (Penn State University)
