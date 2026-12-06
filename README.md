@@ -192,7 +192,7 @@ The projected landscape $\Psi(x_1,x_2)=\min_{x_3}\Psi(x_1,x_2,x_3)$ is used for 
 1. **Data.** Obtain the ADNI data (see [Data availability](#data-availability)). Place the export `ADNIMERGE Customized CSF.xlsx` in `AD Potential Landscape/`. It has the sheets *ADNIMERGE*, *ADNI Org.*, *CSF Biomarker* and *ADNI 1 Biomarker*.
 2. **Preprocessing.** `data_preprocessing_v3_batch.ipynb` corrects the UPENN CSF batches, computes one value per visit, attaches the ADNIMERGE baseline diagnosis and writes `kde_tbin_mat_v3/visits_all.csv`. The folders `CN_data/`, `LMCI_data/` and `AD_data/` of earlier versions are only used for a consistency check.
 3. **EVMDOT and evaluation.** `EnergyOT_2D_AD_particle.ipynb` works on the 83 participants observed at years 0, 1 and 3 after their first valid measurement. The coordinates are $x_1=374-\mathrm{A}\beta_{42}$ and $x_2=$ p-tau, both in pg/mL. The notebook:
-   - estimates a diagonal diffusion matrix $D$ and the measurement error from all valid visits, with a Student-$t$ model of the increments ($D\approx\mathrm{diag}(12.2,\ 7.4)$ units²/yr);
+   - estimates a diagonal diffusion matrix $D$ and the measurement error from all valid visits, with a Student-t model of the increments ($D\approx\mathrm{diag}(12.2,\ 7.4)$ units²/yr);
    - trains Algorithm 2.2 on the three snapshots as unpaired point clouds, with drift $-D\nabla\psi$;
    - selects $\lambda_{\mathrm{reg}}$ and the epoch on five participant-level splits;
    - compares EVMDOT with the Gibbs stationary model ($\psi=-\ln\bar\rho$) and a static model by five-fold cross-fitting.
