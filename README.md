@@ -1,14 +1,11 @@
 # EVMDOT: Energetic Variational Method for Dynamic Optimal Transport
 
-Code accompanying the paper
-
-> S. Wang, C. Liu, and W. Hao. *Learning the Energy Landscapes of Dynamical Systems via Energetic Variational Optimal Transport.* Submitted, 2026.
 
 EVMDOT learns the potential (energy) landscape of a stochastic dynamical system from a few snapshots of its population, given either as densities on a grid or as unpaired particle clouds. The notebooks reproduce the three applications in the paper:
 
 - a three-well energy landscape (benchmark);
 - the Waddington landscapes of two gene-regulatory motifs;
-- the Aβ–p-tau landscape of Alzheimer's disease, learned from ADNI data.
+- the Aβ-tau landscape of Alzheimer's disease, learned from ADNI data.
 
 ---
 
@@ -226,7 +223,3 @@ Data used in the Alzheimer's disease application were obtained from the Alzheime
   note   = {Submitted}
 }
 ```
-
-## Acknowledgments
-
-S.W. and W.H. were supported by the National Institute of General Medical Sciences through grant 1R35GM146894 and by the Huck Chair in AI Mathematical Modeling from Penn State University's Huck Institutes of the Life Sciences. C.L. was partially supported by the National Science Foundation through grants DMS-2410742 and DMS-2118181.
